@@ -34,12 +34,6 @@ namespace SWD.NextIntern.Service
 
         public async Task<string> CreateToken(string ID, string roles)
         {
-            //var key = Encoding.UTF8.GetBytes("swdnextinterniumaycauratnhiu!@#$");
-            //using (var rng = RandomNumberGenerator.Create())
-            //{
-            //    rng.GetBytes(key);
-            //}
-
             var authority = _configuration["Security:Bearer:Authority"];
             var audience = _configuration["Security:Bearer:Audience"];
             var key = Encoding.ASCII.GetBytes(_configuration["Jwt:SecretKey"]);
